@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "registryVersion": "2.1.0",
+  "registryVersion": "2.1.1",
   "name": "McuIDE 官方插件仓库 (DalinYYYY/MCU_IDE_PLUG_IN)",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "plugins": [
     {
       "id": "mcuide.toolchain-ac5",
@@ -88,7 +88,7 @@
     {
       "id": "mcuide.can-protocol-panel",
       "name": "CAN / FDCAN / DBC 电机协议分析仪",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "summary": "Plugin API v2.1 专业协议面板：内置标准 DBC 信号解析器、串口/RTT 帧流旁路抓包（io:streamTap）、MIT/FOC 电机报文构造与 CRC16 计算，支持一键将解码物理量推送至 McuIDE 示波器。",
       "author": "McuIDE Official",
       "homepage": "https://github.com/DalinYYYY/MCU_IDE_PLUG_IN",
@@ -116,9 +116,9 @@
       ],
       "artifacts": {
         "any": {
-          "url": "./packages/mcuide.can-protocol-panel-2.1.0.mcuplugin",
-          "sha256": "d5ed719a00f21b0544dcefc53ec0e416b9d8fdd217b8881d833fd6f9359ba11f",
-          "sizeBytes": 6689
+          "url": "./packages/mcuide.can-protocol-panel-2.1.1.mcuplugin",
+          "sha256": "1f1e94d81ac8d94b360a2143d836f0c5bdbf3da8ef8303375460ab33742b0145",
+          "sizeBytes": 6834
         }
       }
     },
@@ -235,7 +235,7 @@
     {
       "id": "mcuide.static-analyzer",
       "name": "嵌入式 C / MISRA-C 静态合规检查器",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "summary": "Plugin API v2.1 官方垂直插件：零依赖扫描工作区 C/H 源码的嵌入式安全与 MISRA-C 风险（ISR 阻塞调用、动态堆分配、大局部数组爆栈、不安全字符串 API、switch 缺 default 等），一键回灌至「问题」面板与代码波浪线，支持编译后自动复查。",
       "author": "McuIDE Official",
       "homepage": "https://github.com/DalinYYYY/MCU_IDE_PLUG_IN",
@@ -261,9 +261,9 @@
       ],
       "artifacts": {
         "any": {
-          "url": "./packages/mcuide.static-analyzer-1.0.0.mcuplugin",
-          "sha256": "80d58a14d19aa8abaf86e15f2eae822b4547aa586117f5319dddc350eae2cbde",
-          "sizeBytes": 5074
+          "url": "./packages/mcuide.static-analyzer-1.0.1.mcuplugin",
+          "sha256": "cb5498e01522cbf0a81ae3982df2944f0a6d1ee3474ff48084177fd0997c0438",
+          "sizeBytes": 5314
         }
       }
     },
