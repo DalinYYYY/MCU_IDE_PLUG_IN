@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "registryVersion": "2.0.2",
+  "registryVersion": "2.1.0",
   "name": "McuIDE 官方插件仓库 (DalinYYYY/MCU_IDE_PLUG_IN)",
   "updatedAt": "2026-12-26",
   "plugins": [
@@ -47,12 +47,12 @@
     {
       "id": "mcuide.daplink-studio",
       "name": "DAPLink Studio (烧录 / 多扇区 / 高速采集)",
-      "version": "0.3.2",
-      "summary": "官方独立插件：在 McuIDE 主窗口以原版 LinkStudio 界面打开，完整集成 CMSIS-DAP / ST-Link / J-Link 多扇区烧录、高速数据采集、通信终端、在线调试与产线批烧，核心 IDE 零耦合。",
+      "version": "0.3.3",
+      "summary": "官方独立插件 (API v2.1)：在 McuIDE 主窗口以原版 LinkStudio 界面打开，完整集成 CMSIS-DAP / ST-Link / J-Link 多扇区烧录、高速数据采集、通信终端、在线调试与产线批烧，核心 IDE 零耦合。",
       "author": "DAPLink Studio",
       "homepage": "https://github.com/DalinYYYY/MCU_IDE_PLUG_IN",
       "license": "MIT",
-      "engine": ">=0.9.0",
+      "engine": ">=0.9.19",
       "verified": true,
       "categories": [
         "panel",
@@ -73,26 +73,27 @@
         "ui:commands",
         "workspace:read",
         "hardware:lease",
+        "waveform:publish",
         "backend:rpc",
         "process:spawn"
       ],
       "artifacts": {
         "any": {
-          "url": "./packages/mcuide.daplink-studio-0.3.2.mcuplugin",
-          "sha256": "eff50b8ba2e1ed9efe8767570b37e7693337807a0b2d036651e7c18e97a3e811",
-          "sizeBytes": 16548740
+          "url": "./packages/mcuide.daplink-studio-0.3.3.mcuplugin",
+          "sha256": "2e65b3d0879b19dc467e2d499856b337270f6a52423242b65db702a81e4510a1",
+          "sizeBytes": 16548765
         }
       }
     },
     {
       "id": "mcuide.can-protocol-panel",
-      "name": "CAN / 电机帧协议监视面板",
-      "version": "2.0.0",
-      "summary": "Plugin API v2.0 沙箱 UI 面板：支持实时解析电机 CAN/FDCAN 帧、计算 CCITT CRC16、订阅调试态事件，并作为 C 结构体自定义数据渲染器介入 Debug 变量查看。",
+      "name": "CAN / FDCAN / DBC 电机协议分析仪",
+      "version": "2.1.0",
+      "summary": "Plugin API v2.1 专业协议面板：内置标准 DBC 信号解析器、串口/RTT 帧流旁路抓包（io:streamTap）、MIT/FOC 电机报文构造与 CRC16 计算，支持一键将解码物理量推送至 McuIDE 示波器。",
       "author": "McuIDE Official",
       "homepage": "https://github.com/DalinYYYY/MCU_IDE_PLUG_IN",
       "license": "MIT",
-      "engine": ">=0.9.12",
+      "engine": ">=0.9.19",
       "verified": true,
       "categories": [
         "panel"
@@ -100,21 +101,203 @@
       "tags": [
         "can",
         "fdcan",
+        "dbc",
         "motor",
-        "ui",
-        "sdk"
+        "waveform",
+        "v2.1"
       ],
       "permissions": [
         "ui:panel",
         "ui:commands",
         "workspace:read",
-        "debug:read"
+        "debug:read",
+        "waveform:publish",
+        "io:streamTap"
       ],
       "artifacts": {
         "any": {
-          "url": "./packages/mcuide.can-protocol-panel-2.0.0.mcuplugin",
-          "sha256": "f3cf40eee658dcb55cc4dbe3f7bbbb6176d336828d054c8aaadfc1e4dfc7f4eb",
-          "sizeBytes": 2974
+          "url": "./packages/mcuide.can-protocol-panel-2.1.0.mcuplugin",
+          "sha256": "d5ed719a00f21b0544dcefc53ec0e416b9d8fdd217b8881d833fd6f9359ba11f",
+          "sizeBytes": 6689
+        }
+      }
+    },
+    {
+      "id": "mcuide.rtos-inspector",
+      "name": "RTOS 内核感知视图 (FreeRTOS / RT-Thread)",
+      "version": "1.0.0",
+      "summary": "Plugin API v2.1 官方垂直插件：通过 debug:liveStream 自动识别工程中的 FreeRTOS / RT-Thread 内核符号，实时监控任务状态、优先级、栈高水位预警与堆剩余，并同步至 McuIDE 故障/RTOS 面板。",
+      "author": "McuIDE Official",
+      "homepage": "https://github.com/DalinYYYY/MCU_IDE_PLUG_IN",
+      "license": "MIT",
+      "engine": ">=0.9.19",
+      "verified": true,
+      "categories": [
+        "panel"
+      ],
+      "tags": [
+        "rtos",
+        "freertos",
+        "rt-thread",
+        "debug",
+        "stack",
+        "v2.1"
+      ],
+      "permissions": [
+        "ui:panel",
+        "workspace:read",
+        "debug:read",
+        "debug:liveStream",
+        "debug:rtos"
+      ],
+      "artifacts": {
+        "any": {
+          "url": "./packages/mcuide.rtos-inspector-1.0.0.mcuplugin",
+          "sha256": "4d346db864c3151b8c26837ea6a5405c6c284b4715c7cb44198616ffd7c7120e",
+          "sizeBytes": 5125
+        }
+      }
+    },
+    {
+      "id": "mcuide.protocol-plotter",
+      "name": "协议解包与波形桥接 (VOFA+ / JustFloat / 自定义帧)",
+      "version": "1.0.0",
+      "summary": "Plugin API v2.1 官方垂直插件：零冲突旁路挂载 McuIDE 串口与 SEGGER RTT 字节流（io:streamTap），支持 VOFA+ JustFloat、FireWater CSV 及自定义二进制帧（帧头/类型/CRC16），实时解包直推内核示波器。",
+      "author": "McuIDE Official",
+      "homepage": "https://github.com/DalinYYYY/MCU_IDE_PLUG_IN",
+      "license": "MIT",
+      "engine": ">=0.9.19",
+      "verified": true,
+      "categories": [
+        "panel"
+      ],
+      "tags": [
+        "vofa",
+        "justfloat",
+        "serial",
+        "rtt",
+        "oscilloscope",
+        "waveform",
+        "v2.1"
+      ],
+      "permissions": [
+        "ui:panel",
+        "io:streamTap",
+        "waveform:publish",
+        "workspace:read"
+      ],
+      "artifacts": {
+        "any": {
+          "url": "./packages/mcuide.protocol-plotter-1.0.0.mcuplugin",
+          "sha256": "1a407c104f68b9158eccb8ab096614c7ca3448c1448c19a32ce0870766d5a516",
+          "sizeBytes": 5079
+        }
+      }
+    },
+    {
+      "id": "mcuide.motor-foc-studio",
+      "name": "电机 FOC / PID 实时调参工作台",
+      "version": "1.0.0",
+      "summary": "Plugin API v2.1 官方垂直插件：通过 debug:liveStream 与 debug:write 自动发现目标芯片中的 PID/FOC 参数，提供带安全限幅保护的滑块在线调参、阶跃响应测试（同步推示波器）与 C 头文件参数导出。",
+      "author": "McuIDE Official",
+      "homepage": "https://github.com/DalinYYYY/MCU_IDE_PLUG_IN",
+      "license": "MIT",
+      "engine": ">=0.9.19",
+      "verified": true,
+      "categories": [
+        "panel"
+      ],
+      "tags": [
+        "motor",
+        "foc",
+        "pid",
+        "tuning",
+        "debug",
+        "waveform",
+        "v2.1"
+      ],
+      "permissions": [
+        "ui:panel",
+        "workspace:read",
+        "debug:read",
+        "debug:liveStream",
+        "debug:write",
+        "waveform:publish"
+      ],
+      "artifacts": {
+        "any": {
+          "url": "./packages/mcuide.motor-foc-studio-1.0.0.mcuplugin",
+          "sha256": "bc8cf1efb33583b2138e167d43f99c4e7e20b004f47621f54f7d360465a76bf6",
+          "sizeBytes": 5402
+        }
+      }
+    },
+    {
+      "id": "mcuide.static-analyzer",
+      "name": "嵌入式 C / MISRA-C 静态合规检查器",
+      "version": "1.0.0",
+      "summary": "Plugin API v2.1 官方垂直插件：零依赖扫描工作区 C/H 源码的嵌入式安全与 MISRA-C 风险（ISR 阻塞调用、动态堆分配、大局部数组爆栈、不安全字符串 API、switch 缺 default 等），一键回灌至「问题」面板与代码波浪线，支持编译后自动复查。",
+      "author": "McuIDE Official",
+      "homepage": "https://github.com/DalinYYYY/MCU_IDE_PLUG_IN",
+      "license": "MIT",
+      "engine": ">=0.9.19",
+      "verified": true,
+      "categories": [
+        "panel"
+      ],
+      "tags": [
+        "misra",
+        "cppcheck",
+        "static-analysis",
+        "lint",
+        "diagnostics",
+        "v2.1"
+      ],
+      "permissions": [
+        "ui:panel",
+        "workspace:read",
+        "diagnostics:publish",
+        "process:spawn"
+      ],
+      "artifacts": {
+        "any": {
+          "url": "./packages/mcuide.static-analyzer-1.0.0.mcuplugin",
+          "sha256": "80d58a14d19aa8abaf86e15f2eae822b4547aa586117f5319dddc350eae2cbde",
+          "sizeBytes": 5074
+        }
+      }
+    },
+    {
+      "id": "mcuide.cubemx-sync",
+      "name": "STM32CubeMX (.ioc) 引脚与时钟洞察",
+      "version": "1.0.0",
+      "summary": "Plugin API v2.1 官方垂直插件：自动发现并解析工程工作区中的 STM32CubeMX (.ioc) 文件，可视化展示芯片型号一致性核对、SYSCLK/HCLK/APB 时钟树频率、已启用外设与引脚分配表。",
+      "author": "McuIDE Official",
+      "homepage": "https://github.com/DalinYYYY/MCU_IDE_PLUG_IN",
+      "license": "MIT",
+      "engine": ">=0.9.19",
+      "verified": true,
+      "categories": [
+        "panel"
+      ],
+      "tags": [
+        "stm32",
+        "cubemx",
+        "ioc",
+        "pinout",
+        "clock",
+        "v2.1"
+      ],
+      "permissions": [
+        "ui:panel",
+        "workspace:read",
+        "diagnostics:publish"
+      ],
+      "artifacts": {
+        "any": {
+          "url": "./packages/mcuide.cubemx-sync-1.0.0.mcuplugin",
+          "sha256": "c9e56dea1156f2a8e1e32a310351f21173e4948edefaea175328a4bfd5826e69",
+          "sizeBytes": 4671
         }
       }
     },

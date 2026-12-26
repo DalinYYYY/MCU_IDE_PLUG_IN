@@ -1,6 +1,6 @@
 # McuIDE 官方插件仓库 (`MCU_IDE_PLUG_IN`)
 
-> **仓库索引版本**：`v2.0.2` · **更新日期**：`2026-12-26`  
+> **仓库索引版本**：`v2.1.0` · **更新日期**：`2026-12-26`  
 > **索引地址**：`https://raw.githubusercontent.com/DalinYYYY/MCU_IDE_PLUG_IN/main/index.json`
 
 本仓库存放 McuIDE 桌面端（`>= v0.9.6`）可直接在线拉取、校验 SHA-256 并一键安装的官方插件与便携工具链包。
@@ -10,8 +10,13 @@
 | 插件 ID | 名称 | 版本 | 平台 | 最低 McuIDE 版本 | 体积 | SHA-256 (前 12 位) |
 |---|---|---|---|---|---|---|
 | `mcuide.toolchain-ac5` | Arm Compiler 5 (AC5 5.06.7) 工具链插件 | **`v5.06.7`** | `win32-x64` | `>=0.9.5` | 83.31 MiB (5 分卷) | `677789b52bae` |
-| `mcuide.daplink-studio` | DAPLink Studio (烧录 / 多扇区 / 高速采集) | **`v0.3.2`** | `any` | `>=0.9.0` | 15.78 MiB | `eff50b8ba2e1` |
-| `mcuide.can-protocol-panel` | CAN / 电机帧协议监视面板 | **`v2.0.0`** | `any` | `>=0.9.12` | 2.9 KiB | `f3cf40eee658` |
+| `mcuide.daplink-studio` | DAPLink Studio (烧录 / 多扇区 / 高速采集) | **`v0.3.3`** | `any` | `>=0.9.19` | 15.78 MiB | `2e65b3d0879b` |
+| `mcuide.can-protocol-panel` | CAN / FDCAN / DBC 电机协议分析仪 | **`v2.1.0`** | `any` | `>=0.9.19` | 6.5 KiB | `d5ed719a00f2` |
+| `mcuide.rtos-inspector` | RTOS 内核感知视图 (FreeRTOS / RT-Thread) | **`v1.0.0`** | `any` | `>=0.9.19` | 5.0 KiB | `4d346db864c3` |
+| `mcuide.protocol-plotter` | 协议解包与波形桥接 (VOFA+ / JustFloat / 自定义帧) | **`v1.0.0`** | `any` | `>=0.9.19` | 5.0 KiB | `1a407c104f68` |
+| `mcuide.motor-foc-studio` | 电机 FOC / PID 实时调参工作台 | **`v1.0.0`** | `any` | `>=0.9.19` | 5.3 KiB | `bc8cf1efb335` |
+| `mcuide.static-analyzer` | 嵌入式 C / MISRA-C 静态合规检查器 | **`v1.0.0`** | `any` | `>=0.9.19` | 5.0 KiB | `80d58a14d19a` |
+| `mcuide.cubemx-sync` | STM32CubeMX (.ioc) 引脚与时钟洞察 | **`v1.0.0`** | `any` | `>=0.9.19` | 4.6 KiB | `c9e56dea1156` |
 | `mcuide.stm32g4-svd-pack` | STM32G474 / G491 CMSIS-SVD 芯片包 | **`v2.0.0`** | `any` | `>=0.9.12` | 1.7 KiB | `00eb190334b1` |
 | `mcuide.mcp-stm32-helper` | MCP 嵌入式计算与位域助手 | **`v1.0.0`** | `any` | `>=0.3.0` | 2.0 KiB | `bf97067649cf` |
 | `mcuide.cli-ninja-toolchain` | Ninja / Arm Compiler CLI 诊断工具包 | **`v1.12.1`** | `any` | `>=0.3.0` | 0.7 KiB | `004f54d0536e` |
