@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "registryVersion": "2.0.0",
+  "registryVersion": "2.0.1",
   "name": "McuIDE 官方插件仓库 (DalinYYYY/MCU_IDE_PLUG_IN)",
   "updatedAt": "2026-12-26",
   "plugins": [
@@ -47,7 +47,7 @@
     {
       "id": "mcuide.daplink-studio",
       "name": "DAPLink Studio (烧录 / 多扇区 / 高速采集)",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "summary": "官方独立插件：在 McuIDE 主窗口以原版 LinkStudio 界面打开，完整集成 CMSIS-DAP / ST-Link / J-Link 多扇区烧录、高速数据采集、通信终端、在线调试与产线批烧，核心 IDE 零耦合。",
       "author": "DAPLink Studio",
       "homepage": "https://github.com/DalinYYYY/MCU_IDE_PLUG_IN",
@@ -78,9 +78,9 @@
       ],
       "artifacts": {
         "any": {
-          "url": "./packages/mcuide.daplink-studio-0.3.0.mcuplugin",
-          "sha256": "66a04de4f3a15e443f9306f54ff0dd3bec27bbf67606a13cc3b4f935f06dbee1",
-          "sizeBytes": 16542793
+          "url": "./packages/mcuide.daplink-studio-0.3.1.mcuplugin",
+          "sha256": "81b984424a2a776e23f35268f05c7faa2a71b99c295668fdf066d282c1201bce",
+          "sizeBytes": 16547011
         }
       }
     },
