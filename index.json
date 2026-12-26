@@ -77,8 +77,8 @@
       "artifacts": {
         "any": {
           "url": "./packages/mcuide.daplink-studio-0.2.40.mcuplugin",
-          "sha256": "b84e1f0858fa45bc0f2ca771e837b7d423e2009e0b45a032bfb6cd9b5712531f",
-          "sizeBytes": 16527001
+          "sha256": "8d9b239557ca2192dece4ebf097461ed2bb15a504422121e0e74c27c335f5cfa",
+          "sizeBytes": 16526617
         }
       }
     },

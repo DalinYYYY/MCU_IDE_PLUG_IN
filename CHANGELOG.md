@@ -5,7 +5,7 @@
 首次发布 McuIDE 官方插件集合至 `DalinYYYY/MCU_IDE_PLUG_IN`：
 
 - **`mcuide.toolchain-ac5` `v5.06.7`** — Arm Compiler 5 (AC5 5.06.7) 工具链插件（SHA-256: `3a6e0eeff99b347fdc3f6f9def68764b8326e3b5c0f77e5d24335f32f6924e69`）
-- **`mcuide.daplink-studio` `v0.2.40`** — DAPLink Studio (烧录 / 多扇区 / 高速采集)（SHA-256: `b84e1f0858fa45bc0f2ca771e837b7d423e2009e0b45a032bfb6cd9b5712531f`）
+- **`mcuide.daplink-studio` `v0.2.40`** — DAPLink Studio (烧录 / 多扇区 / 高速采集)（SHA-256: `8d9b239557ca2192dece4ebf097461ed2bb15a504422121e0e74c27c335f5cfa`）
 - **`mcuide.can-protocol-panel` `v1.0.0`** — CAN / 电机帧协议监视面板（SHA-256: `8b8d060edbdaf25c06b4fb57fe844e0b100580dbbf144837032a08199c530d52`）
 - **`mcuide.stm32g4-svd-pack` `v1.0.0`** — STM32G474 / G491 CMSIS-SVD 芯片包（SHA-256: `4e1b2dc72564bddfcd6e4d71d8f6a4dca61c7d8308fad3493d7f9f46e62b9bdc`）
 - **`mcuide.mcp-stm32-helper` `v1.0.0`** — MCP 嵌入式计算与位域助手（SHA-256: `7a917324d9f2ccf5187e8dce790cf19acca5aee82ec22c48d15b7cbcf257af9d`）

@@ -10,7 +10,7 @@
 | 插件 ID | 名称 | 版本 | 平台 | 最低 McuIDE 版本 | 体积 | SHA-256 (前 12 位) |
 |---|---|---|---|---|---|---|
 | `mcuide.toolchain-ac5` | Arm Compiler 5 (AC5 5.06.7) 工具链插件 | **`v5.06.7`** | `win32-x64` | `>=0.9.5` | 83.31 MiB (5 分卷) | `3a6e0eeff99b` |
-| `mcuide.daplink-studio` | DAPLink Studio (烧录 / 多扇区 / 高速采集) | **`v0.2.40`** | `any` | `>=0.9.0` | 15.76 MiB | `b84e1f0858fa` |
+| `mcuide.daplink-studio` | DAPLink Studio (烧录 / 多扇区 / 高速采集) | **`v0.2.40`** | `any` | `>=0.9.0` | 15.76 MiB | `8d9b239557ca` |
 | `mcuide.can-protocol-panel` | CAN / 电机帧协议监视面板 | **`v1.0.0`** | `any` | `>=0.3.0` | 2.6 KiB | `8b8d060edbda` |
 | `mcuide.stm32g4-svd-pack` | STM32G474 / G491 CMSIS-SVD 芯片包 | **`v1.0.0`** | `any` | `>=0.3.0` | 1.5 KiB | `4e1b2dc72564` |
 | `mcuide.mcp-stm32-helper` | MCP 嵌入式计算与位域助手 | **`v1.0.0`** | `any` | `>=0.3.0` | 2.0 KiB | `7a917324d9f2` |
