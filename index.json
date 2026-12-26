@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "registryVersion": "1.0.0",
+  "registryVersion": "1.0.1",
   "name": "McuIDE 官方插件仓库 (DalinYYYY/MCU_IDE_PLUG_IN)",
   "updatedAt": "2026-12-26",
   "plugins": [
@@ -32,8 +32,8 @@
       "artifacts": {
         "win32-x64": {
           "url": "./packages/mcuide.toolchain-ac5-5.06.7-win32-x64.mcuplugin",
-          "sha256": "d5797250bf2b7cb18fce97819eba67cd8be289ce8891e5949a24ff0a34160566",
-          "sizeBytes": 87192643,
+          "sha256": "3a6e0eeff99b347fdc3f6f9def68764b8326e3b5c0f77e5d24335f32f6924e69",
+          "sizeBytes": 87357971,
           "parts": [
             "./packages/mcuide.toolchain-ac5-5.06.7-win32-x64.mcuplugin.part01",
             "./packages/mcuide.toolchain-ac5-5.06.7-win32-x64.mcuplugin.part02",
@@ -47,7 +47,7 @@
     {
       "id": "mcuide.daplink-studio",
       "name": "DAPLink Studio (烧录 / 多扇区 / 高速采集)",
-      "version": "0.2.39",
+      "version": "0.2.40",
       "summary": "官方独立插件：在 McuIDE 主窗口以原版 LinkStudio 界面打开，完整集成 CMSIS-DAP / ST-Link / J-Link 多扇区烧录、高速数据采集、通信终端、在线调试与产线批烧，核心 IDE 零耦合。",
       "author": "DAPLink Studio",
       "homepage": "https://github.com/DalinYYYY/MCU_IDE_PLUG_IN",
@@ -76,9 +76,9 @@
       ],
       "artifacts": {
         "any": {
-          "url": "./packages/mcuide.daplink-studio-0.2.39.mcuplugin",
-          "sha256": "2056cf2722a0adaee0f08ee4a121ec33bf4e279af030919b3c6a9d3a6b1dfb8b",
-          "sizeBytes": 16717926
+          "url": "./packages/mcuide.daplink-studio-0.2.40.mcuplugin",
+          "sha256": "b84e1f0858fa45bc0f2ca771e837b7d423e2009e0b45a032bfb6cd9b5712531f",
+          "sizeBytes": 16527001
         }
       }
     },
@@ -109,8 +109,8 @@
       "artifacts": {
         "any": {
           "url": "./packages/mcuide.can-protocol-panel-1.0.0.mcuplugin",
-          "sha256": "11c540c0d1a987fbc7e23e77a2263d5a202a2b441658c987b44fa165b25c16d5",
-          "sizeBytes": 2703
+          "sha256": "8b8d060edbdaf25c06b4fb57fe844e0b100580dbbf144837032a08199c530d52",
+          "sizeBytes": 2656
         }
       }
     },
@@ -139,8 +139,8 @@
       "artifacts": {
         "any": {
           "url": "./packages/mcuide.stm32g4-svd-pack-1.0.0.mcuplugin",
-          "sha256": "e87990dfba8554b590bb5e214389d24916958b0943623fac574660e5642e5408",
-          "sizeBytes": 1556
+          "sha256": "4e1b2dc72564bddfcd6e4d71d8f6a4dca61c7d8308fad3493d7f9f46e62b9bdc",
+          "sizeBytes": 1559
         }
       }
     },
@@ -169,8 +169,8 @@
       "artifacts": {
         "any": {
           "url": "./packages/mcuide.mcp-stm32-helper-1.0.0.mcuplugin",
-          "sha256": "75059ca0678641e259bc175ba257efd35e56f4485529e4b42f0533cc864b7a44",
-          "sizeBytes": 2028
+          "sha256": "7a917324d9f2ccf5187e8dce790cf19acca5aee82ec22c48d15b7cbcf257af9d",
+          "sizeBytes": 2010
         }
       }
     },
@@ -199,8 +199,8 @@
       "artifacts": {
         "any": {
           "url": "./packages/mcuide.cli-ninja-toolchain-1.12.1.mcuplugin",
-          "sha256": "fa76a5cfcbaac9d9daa5446026db57b0c30ac0222216915943025b134175edfa",
-          "sizeBytes": 735
+          "sha256": "b9efc8003fdccd7eb52dd2e8434b45fa6cf1b5d62825f689f9c04e234c291929",
+          "sizeBytes": 726
         }
       }
     },
@@ -226,8 +226,8 @@
       "artifacts": {
         "any": {
           "url": "./packages/mcuide.theme-nordic-slate-1.0.0.mcuplugin",
-          "sha256": "2919c77719300ac8b8bab5427d305f4cabc5ceedf509b46e149295fecf48a6f3",
-          "sizeBytes": 684
+          "sha256": "9876a83e9988927f3409180d3458506cfb38ef89afbfc2a0ba549975c26e0ac3",
+          "sizeBytes": 677
         }
       }
     },
@@ -257,8 +257,8 @@
       "artifacts": {
         "any": {
           "url": "./packages/mcuide.backend-cmake-inspector-1.0.0.mcuplugin",
-          "sha256": "99f2a8fe2f67b064e8e5f482258a60176246872d559abc583cb3484f78ef2e7d",
-          "sizeBytes": 1164
+          "sha256": "d22004a62557ada63db2507fff150a092cdaf5515432037de7e906f1035c2215",
+          "sizeBytes": 1153
         }
       }
     }
