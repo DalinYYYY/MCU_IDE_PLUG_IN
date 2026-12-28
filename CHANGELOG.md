@@ -1,5 +1,9 @@
 # 更新日志 (CHANGELOG)
 
+## Registry `v2.1.2` (2026-12-28)
+
+从当前索引和分发目录移除旧 AC5 工具链包。自研商业编译器适配器由独立的 [MCU_IDE_TOOLCHAINS](https://github.com/daliny1024-glitch/MCU_IDE_TOOLCHAINS) 仓库提供。其余 12 个插件保持原版本。
+
 ## Registry `v2.1.1` (2026-12-27)
 
 首次发布 McuIDE 官方插件集合至 `DalinYYYY/MCU_IDE_PLUG_IN`：

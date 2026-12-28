@@ -1,49 +1,9 @@
 {
   "schemaVersion": 2,
-  "registryVersion": "2.1.1",
+  "registryVersion": "2.1.2",
   "name": "McuIDE 官方插件仓库 (DalinYYYY/MCU_IDE_PLUG_IN)",
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "plugins": [
-    {
-      "id": "mcuide.toolchain-ac5",
-      "name": "Arm Compiler 5 (AC5 5.06.7) 工具链插件",
-      "version": "5.06.7",
-      "summary": "便携版 Arm Compiler 5.06 update 7 (armcc / armasm / armlink / fromelf + 完整标准库与 Cortex-M 支持)，在没有 AC5 的电脑上下载即用，配合 McuIDE 内置多核引擎无需 Ninja。",
-      "author": "DalinYYYY / McuIDE",
-      "homepage": "https://github.com/DalinYYYY/MCU_IDE_PLUG_IN",
-      "license": "Proprietary / Arm",
-      "engine": ">=0.9.5",
-      "verified": true,
-      "categories": [
-        "cli"
-      ],
-      "tags": [
-        "ac5",
-        "armcc",
-        "keil",
-        "mdk",
-        "toolchain",
-        "compiler",
-        "stm32"
-      ],
-      "permissions": [
-        "process:spawn"
-      ],
-      "artifacts": {
-        "win32-x64": {
-          "url": "./packages/mcuide.toolchain-ac5-5.06.7-win32-x64.mcuplugin",
-          "sha256": "677789b52bae5b3c159e8000a301c1d28ee206a20e7bb4d33dee43168f923858",
-          "sizeBytes": 87357970,
-          "parts": [
-            "./packages/mcuide.toolchain-ac5-5.06.7-win32-x64.mcuplugin.part01",
-            "./packages/mcuide.toolchain-ac5-5.06.7-win32-x64.mcuplugin.part02",
-            "./packages/mcuide.toolchain-ac5-5.06.7-win32-x64.mcuplugin.part03",
-            "./packages/mcuide.toolchain-ac5-5.06.7-win32-x64.mcuplugin.part04",
-            "./packages/mcuide.toolchain-ac5-5.06.7-win32-x64.mcuplugin.part05"
-          ]
-        }
-      }
-    },
     {
       "id": "mcuide.daplink-studio",
       "name": "DAPLink Studio (烧录 / 多扇区 / 高速采集)",
