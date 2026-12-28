@@ -1,5 +1,9 @@
 # 更新日志 (CHANGELOG)
 
+## Registry `v2.1.3` (2026-12-28)
+
+12 个官方插件分别设立独立目录，附使用说明和流程图。根索引改为指向各自目录，旧 packages/ 下载路径继续可用。安装包版本和内容均未改变。
+
 ## Registry `v2.1.2` (2026-12-28)
 
 从当前索引和分发目录移除旧 AC5 工具链包。自研商业编译器适配器由独立的 [MCU_IDE_TOOLCHAINS](https://github.com/daliny1024-glitch/MCU_IDE_TOOLCHAINS) 仓库提供。其余 12 个插件保持原版本。

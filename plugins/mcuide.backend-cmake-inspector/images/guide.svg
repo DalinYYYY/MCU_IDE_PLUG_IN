@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 116" width="720" height="116" role="img">
+  <title>工程根目录|文件检测|构建文件列表</title>
+  <rect width="720" height="116" rx="12" fill="#132236"/>
+  <path d="M120 36H600" stroke="#435a74" stroke-width="2" stroke-dasharray="4 5"/>
+  <g transform="translate(120 36)" text-anchor="middle" font-family="Segoe UI,Microsoft YaHei,sans-serif">
+    <circle r="18" fill="#c2abff"/>
+    <text y="6" font-size="17" font-weight="bold" fill="#132236">1</text>
+    <text y="52" font-size="21" fill="#f1f6ff">工程根目录</text>
+  </g>
+  <g transform="translate(360 36)" text-anchor="middle" font-family="Segoe UI,Microsoft YaHei,sans-serif">
+    <circle r="18" fill="#c2abff"/>
+    <text y="6" font-size="17" font-weight="bold" fill="#132236">2</text>
+    <text y="52" font-size="21" fill="#f1f6ff">文件检测</text>
+  </g>
+  <g transform="translate(600 36)" text-anchor="middle" font-family="Segoe UI,Microsoft YaHei,sans-serif">
+    <circle r="18" fill="#c2abff"/>
+    <text y="6" font-size="17" font-weight="bold" fill="#132236">3</text>
+    <text y="52" font-size="21" fill="#f1f6ff">构建文件列表</text>
+  </g>
+</svg>

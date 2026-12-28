@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "registryVersion": "2.1.2",
+  "registryVersion": "2.1.3",
   "name": "McuIDE 官方插件仓库 (DalinYYYY/MCU_IDE_PLUG_IN)",
   "updatedAt": "2026-12-28",
   "plugins": [
@@ -39,11 +39,12 @@
       ],
       "artifacts": {
         "any": {
-          "url": "./packages/mcuide.daplink-studio-0.3.3.mcuplugin",
+          "url": "./plugins/mcuide.daplink-studio/mcuide.daplink-studio-0.3.3.mcuplugin",
           "sha256": "2e65b3d0879b19dc467e2d499856b337270f6a52423242b65db702a81e4510a1",
           "sizeBytes": 16548765
         }
-      }
+      },
+      "readme": "./plugins/mcuide.daplink-studio/README.md"
     },
     {
       "id": "mcuide.can-protocol-panel",
@@ -76,11 +77,12 @@
       ],
       "artifacts": {
         "any": {
-          "url": "./packages/mcuide.can-protocol-panel-2.1.1.mcuplugin",
+          "url": "./plugins/mcuide.can-protocol-panel/mcuide.can-protocol-panel-2.1.1.mcuplugin",
           "sha256": "1f1e94d81ac8d94b360a2143d836f0c5bdbf3da8ef8303375460ab33742b0145",
           "sizeBytes": 6834
         }
-      }
+      },
+      "readme": "./plugins/mcuide.can-protocol-panel/README.md"
     },
     {
       "id": "mcuide.rtos-inspector",
@@ -112,11 +114,12 @@
       ],
       "artifacts": {
         "any": {
-          "url": "./packages/mcuide.rtos-inspector-1.0.0.mcuplugin",
+          "url": "./plugins/mcuide.rtos-inspector/mcuide.rtos-inspector-1.0.0.mcuplugin",
           "sha256": "4d346db864c3151b8c26837ea6a5405c6c284b4715c7cb44198616ffd7c7120e",
           "sizeBytes": 5125
         }
-      }
+      },
+      "readme": "./plugins/mcuide.rtos-inspector/README.md"
     },
     {
       "id": "mcuide.protocol-plotter",
@@ -148,11 +151,12 @@
       ],
       "artifacts": {
         "any": {
-          "url": "./packages/mcuide.protocol-plotter-1.0.0.mcuplugin",
+          "url": "./plugins/mcuide.protocol-plotter/mcuide.protocol-plotter-1.0.0.mcuplugin",
           "sha256": "1a407c104f68b9158eccb8ab096614c7ca3448c1448c19a32ce0870766d5a516",
           "sizeBytes": 5079
         }
-      }
+      },
+      "readme": "./plugins/mcuide.protocol-plotter/README.md"
     },
     {
       "id": "mcuide.motor-foc-studio",
@@ -186,11 +190,12 @@
       ],
       "artifacts": {
         "any": {
-          "url": "./packages/mcuide.motor-foc-studio-1.0.0.mcuplugin",
+          "url": "./plugins/mcuide.motor-foc-studio/mcuide.motor-foc-studio-1.0.0.mcuplugin",
           "sha256": "bc8cf1efb33583b2138e167d43f99c4e7e20b004f47621f54f7d360465a76bf6",
           "sizeBytes": 5402
         }
-      }
+      },
+      "readme": "./plugins/mcuide.motor-foc-studio/README.md"
     },
     {
       "id": "mcuide.static-analyzer",
@@ -221,11 +226,12 @@
       ],
       "artifacts": {
         "any": {
-          "url": "./packages/mcuide.static-analyzer-1.0.1.mcuplugin",
+          "url": "./plugins/mcuide.static-analyzer/mcuide.static-analyzer-1.0.1.mcuplugin",
           "sha256": "cb5498e01522cbf0a81ae3982df2944f0a6d1ee3474ff48084177fd0997c0438",
           "sizeBytes": 5314
         }
-      }
+      },
+      "readme": "./plugins/mcuide.static-analyzer/README.md"
     },
     {
       "id": "mcuide.cubemx-sync",
@@ -255,11 +261,12 @@
       ],
       "artifacts": {
         "any": {
-          "url": "./packages/mcuide.cubemx-sync-1.0.0.mcuplugin",
+          "url": "./plugins/mcuide.cubemx-sync/mcuide.cubemx-sync-1.0.0.mcuplugin",
           "sha256": "c9e56dea1156f2a8e1e32a310351f21173e4948edefaea175328a4bfd5826e69",
           "sizeBytes": 4671
         }
-      }
+      },
+      "readme": "./plugins/mcuide.cubemx-sync/README.md"
     },
     {
       "id": "mcuide.stm32g4-svd-pack",
@@ -285,11 +292,12 @@
       ],
       "artifacts": {
         "any": {
-          "url": "./packages/mcuide.stm32g4-svd-pack-2.0.0.mcuplugin",
+          "url": "./plugins/mcuide.stm32g4-svd-pack/mcuide.stm32g4-svd-pack-2.0.0.mcuplugin",
           "sha256": "00eb190334b19d7d54e8270beec4b07bfa51668c4ce65468cf5c5f26b6e907d7",
           "sizeBytes": 1750
         }
-      }
+      },
+      "readme": "./plugins/mcuide.stm32g4-svd-pack/README.md"
     },
     {
       "id": "mcuide.mcp-stm32-helper",
@@ -315,11 +323,12 @@
       ],
       "artifacts": {
         "any": {
-          "url": "./packages/mcuide.mcp-stm32-helper-1.0.0.mcuplugin",
+          "url": "./plugins/mcuide.mcp-stm32-helper/mcuide.mcp-stm32-helper-1.0.0.mcuplugin",
           "sha256": "bf97067649cf9b222105ed1dc17e5ed71773308b28a563051286297b18784e05",
           "sizeBytes": 2012
         }
-      }
+      },
+      "readme": "./plugins/mcuide.mcp-stm32-helper/README.md"
     },
     {
       "id": "mcuide.cli-ninja-toolchain",
@@ -345,11 +354,12 @@
       ],
       "artifacts": {
         "any": {
-          "url": "./packages/mcuide.cli-ninja-toolchain-1.12.1.mcuplugin",
+          "url": "./plugins/mcuide.cli-ninja-toolchain/mcuide.cli-ninja-toolchain-1.12.1.mcuplugin",
           "sha256": "004f54d0536ed8a3e46633be2707ba054a652f2e0e9a241c315d72106ca00513",
           "sizeBytes": 727
         }
-      }
+      },
+      "readme": "./plugins/mcuide.cli-ninja-toolchain/README.md"
     },
     {
       "id": "mcuide.theme-nordic-slate",
@@ -372,11 +382,12 @@
       "permissions": [],
       "artifacts": {
         "any": {
-          "url": "./packages/mcuide.theme-nordic-slate-1.0.0.mcuplugin",
+          "url": "./plugins/mcuide.theme-nordic-slate/mcuide.theme-nordic-slate-1.0.0.mcuplugin",
           "sha256": "fbb8de9ea1583c6a93f651a8c49aca369be79332690544eb3abb4c6d0aba33c4",
           "sizeBytes": 679
         }
-      }
+      },
+      "readme": "./plugins/mcuide.theme-nordic-slate/README.md"
     },
     {
       "id": "mcuide.backend-cmake-inspector",
@@ -403,11 +414,12 @@
       ],
       "artifacts": {
         "any": {
-          "url": "./packages/mcuide.backend-cmake-inspector-1.0.0.mcuplugin",
+          "url": "./plugins/mcuide.backend-cmake-inspector/mcuide.backend-cmake-inspector-1.0.0.mcuplugin",
           "sha256": "df1a72cf92051f568be8a0a7c43cf83695dc663a8c9d522937b7ea750242a4f8",
           "sizeBytes": 1155
         }
-      }
+      },
+      "readme": "./plugins/mcuide.backend-cmake-inspector/README.md"
     }
   ]
 }
