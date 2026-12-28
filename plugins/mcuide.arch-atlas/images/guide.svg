@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 156" width="720" height="156" role="img">
+  <title>ArchAtlas 嵌入式架构与并发透视流程</title>
+  <rect width="720" height="156" rx="12" fill="#132236"/>
+  <path d="M126 48H594" stroke="#435a74" stroke-width="2" stroke-dasharray="4 5"/>
+  <g transform="translate(126 48)" text-anchor="middle" font-family="Segoe UI,Microsoft YaHei,sans-serif">
+    <circle r="18" fill="#22d3ee"/>
+    <text y="6" font-size="16" font-weight="bold" fill="#0b1524">1</text>
+    <text y="42" font-size="18" font-weight="600" fill="#f1f6ff">C/C++ 源码与产物</text>
+    <text y="66" font-size="12" fill="#94a3b8">.c/.h · .uvprojx · .ioc · .htm/.map</text>
+  </g>
+  <g transform="translate(360 48)" text-anchor="middle" font-family="Segoe UI,Microsoft YaHei,sans-serif">
+    <circle r="18" fill="#fb923c"/>
+    <text y="6" font-size="16" font-weight="bold" fill="#0b1524">2</text>
+    <text y="42" font-size="18" font-weight="600" fill="#f1f6ff">架构 / 调用 / 并发图谱</text>
+    <text y="66" font-size="12" fill="#94a3b8">分层框架 · 调用树 · ISR/RTOS 泳道</text>
+  </g>
+  <g transform="translate(594 48)" text-anchor="middle" font-family="Segoe UI,Microsoft YaHei,sans-serif">
+    <circle r="18" fill="#34d399"/>
+    <text y="6" font-size="16" font-weight="bold" fill="#0b1524">3</text>
+    <text y="42" font-size="18" font-weight="600" fill="#f1f6ff">证据跳转与交付</text>
+    <text y="66" font-size="12" fill="#94a3b8">直跳源码 · 问题回灌 · 离线 HTML/SVG</text>
+  </g>
+</svg>

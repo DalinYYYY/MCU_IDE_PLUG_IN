@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
-  "registryVersion": "2.1.3",
+  "registryVersion": "2.1.4",
   "name": "McuIDE 官方插件仓库 (DalinYYYY/MCU_IDE_PLUG_IN)",
   "updatedAt": "2026-12-28",
   "plugins": [
     {
       "id": "mcuide.daplink-studio",
       "name": "DAPLink Studio (烧录 / 多扇区 / 高速采集)",
-      "version": "0.3.3",
+      "version": "0.3.4",
       "summary": "官方独立插件 (API v2.1)：在 McuIDE 主窗口以原版 LinkStudio 界面打开，完整集成 CMSIS-DAP / ST-Link / J-Link 多扇区烧录、高速数据采集、通信终端、在线调试与产线批烧，核心 IDE 零耦合。",
       "author": "DAPLink Studio",
       "homepage": "https://github.com/DalinYYYY/MCU_IDE_PLUG_IN",
@@ -39,12 +39,52 @@
       ],
       "artifacts": {
         "any": {
-          "url": "./plugins/mcuide.daplink-studio/mcuide.daplink-studio-0.3.3.mcuplugin",
-          "sha256": "2e65b3d0879b19dc467e2d499856b337270f6a52423242b65db702a81e4510a1",
-          "sizeBytes": 16548765
+          "url": "./plugins/mcuide.daplink-studio/mcuide.daplink-studio-0.3.4.mcuplugin",
+          "sha256": "cf2ec1946a60ad568995635b5d8ba36f1b652642e3957f957ca501c8e545b3c4",
+          "sizeBytes": 16554187
         }
       },
       "readme": "./plugins/mcuide.daplink-studio/README.md"
+    },
+    {
+      "id": "mcuide.arch-atlas",
+      "name": "ArchAtlas 嵌入式架构与并发透视图",
+      "version": "0.1.0",
+      "summary": "轻量离线嵌入式 C/C++ 架构图谱插件：自动绘制分层软件框架、文件与函数调用关系、RTOS/ISR 多线程运行逻辑与启动初始化流，融合 .uvprojx/.ioc/.htm/.su/.map 与实时调试态，支持源码双向跳转、上下游追踪、竞态/阻塞检测与交互式 HTML/SVG 导出。",
+      "author": "McuIDE Official",
+      "homepage": "https://github.com/DalinYYYY/MCU_IDE_PLUG_IN",
+      "license": "MIT",
+      "engine": ">=0.9.19",
+      "verified": true,
+      "categories": [
+        "panel"
+      ],
+      "tags": [
+        "architecture",
+        "call-graph",
+        "rtos",
+        "concurrency",
+        "isr",
+        "diagram",
+        "main-window",
+        "v2.1"
+      ],
+      "permissions": [
+        "ui:panel",
+        "ui:commands",
+        "workspace:read",
+        "diagnostics:publish",
+        "debug:read",
+        "debug:liveStream"
+      ],
+      "artifacts": {
+        "any": {
+          "url": "./plugins/mcuide.arch-atlas/mcuide.arch-atlas-0.1.0.mcuplugin",
+          "sha256": "79a40a6855c4f4a0a054f51fb25d5685d2f30916b96671ba435915c38a7da18a",
+          "sizeBytes": 78368
+        }
+      },
+      "readme": "./plugins/mcuide.arch-atlas/README.md"
     },
     {
       "id": "mcuide.can-protocol-panel",

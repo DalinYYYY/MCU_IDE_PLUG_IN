@@ -1,6 +1,6 @@
 # McuIDE 官方插件仓库 (`MCU_IDE_PLUG_IN`)
 
-> **仓库索引版本**：`v2.1.3` · **更新日期**：`2026-12-28`
+> **仓库索引版本**：`v2.1.4` · **更新日期**：`2026-12-28`  
 > **索引地址**：`https://raw.githubusercontent.com/DalinYYYY/MCU_IDE_PLUG_IN/main/index.json`
 
 本仓库存放 McuIDE 桌面端（`>= v0.9.6`）可直接在线拉取、校验 SHA-256 并一键安装的官方插件与便携工具链包。
@@ -11,7 +11,8 @@
 
 | 插件 ID | 名称 | 版本 | 平台 | 最低 McuIDE 版本 | 体积 | SHA-256 (前 12 位) |
 |---|---|---|---|---|---|---|
-| [`mcuide.daplink-studio`](./plugins/mcuide.daplink-studio/README.md) | DAPLink Studio (烧录 / 多扇区 / 高速采集) | **`v0.3.3`** | `any` | `>=0.9.19` | 15.78 MiB | `2e65b3d0879b` |
+| [`mcuide.daplink-studio`](./plugins/mcuide.daplink-studio/README.md) | DAPLink Studio (烧录 / 多扇区 / 高速采集) | **`v0.3.4`** | `any` | `>=0.9.19` | 15.79 MiB | `cf2ec1946a60` |
+| [`mcuide.arch-atlas`](./plugins/mcuide.arch-atlas/README.md) | ArchAtlas 嵌入式架构与并发透视图 | **`v0.1.0`** | `any` | `>=0.9.19` | 76.5 KiB | `79a40a6855c4` |
 | [`mcuide.can-protocol-panel`](./plugins/mcuide.can-protocol-panel/README.md) | CAN / FDCAN / DBC 电机协议分析仪 | **`v2.1.1`** | `any` | `>=0.9.19` | 6.7 KiB | `1f1e94d81ac8` |
 | [`mcuide.rtos-inspector`](./plugins/mcuide.rtos-inspector/README.md) | RTOS 内核感知视图 (FreeRTOS / RT-Thread) | **`v1.0.0`** | `any` | `>=0.9.19` | 5.0 KiB | `4d346db864c3` |
 | [`mcuide.protocol-plotter`](./plugins/mcuide.protocol-plotter/README.md) | 协议解包与波形桥接 (VOFA+ / JustFloat / 自定义帧) | **`v1.0.0`** | `any` | `>=0.9.19` | 5.0 KiB | `1a407c104f68` |

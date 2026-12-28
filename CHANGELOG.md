@@ -1,19 +1,11 @@
 # 更新日志 (CHANGELOG)
 
-## Registry `v2.1.3` (2026-12-28)
+## Registry `v2.1.4` (2026-12-28)
 
-12 个官方插件分别设立独立目录，附使用说明和流程图。根索引改为指向各自目录，旧 packages/ 下载路径继续可用。安装包版本和内容均未改变。
+McuIDE 官方插件集合 `DalinYYYY/MCU_IDE_PLUG_IN`：
 
-## Registry `v2.1.2` (2026-12-28)
-
-从当前索引和分发目录移除旧 AC5 工具链包。自研商业编译器适配器由独立的 [MCU_IDE_TOOLCHAINS](https://github.com/daliny1024-glitch/MCU_IDE_TOOLCHAINS) 仓库提供。其余 12 个插件保持原版本。
-
-## Registry `v2.1.1` (2026-12-27)
-
-首次发布 McuIDE 官方插件集合至 `DalinYYYY/MCU_IDE_PLUG_IN`：
-
-- **`mcuide.toolchain-ac5` `v5.06.7`** — Arm Compiler 5 (AC5 5.06.7) 工具链插件（SHA-256: `677789b52bae5b3c159e8000a301c1d28ee206a20e7bb4d33dee43168f923858`）
-- **`mcuide.daplink-studio` `v0.3.3`** — DAPLink Studio (烧录 / 多扇区 / 高速采集)（SHA-256: `2e65b3d0879b19dc467e2d499856b337270f6a52423242b65db702a81e4510a1`）
+- **`mcuide.daplink-studio` `v0.3.4`** — DAPLink Studio (烧录 / 多扇区 / 高速采集)（SHA-256: `cf2ec1946a60ad568995635b5d8ba36f1b652642e3957f957ca501c8e545b3c4`）
+- **`mcuide.arch-atlas` `v0.1.0`** — ArchAtlas 嵌入式架构与并发透视图（SHA-256: `79a40a6855c4f4a0a054f51fb25d5685d2f30916b96671ba435915c38a7da18a`）
 - **`mcuide.can-protocol-panel` `v2.1.1`** — CAN / FDCAN / DBC 电机协议分析仪（SHA-256: `1f1e94d81ac8d94b360a2143d836f0c5bdbf3da8ef8303375460ab33742b0145`）
 - **`mcuide.rtos-inspector` `v1.0.0`** — RTOS 内核感知视图 (FreeRTOS / RT-Thread)（SHA-256: `4d346db864c3151b8c26837ea6a5405c6c284b4715c7cb44198616ffd7c7120e`）
 - **`mcuide.protocol-plotter` `v1.0.0`** — 协议解包与波形桥接 (VOFA+ / JustFloat / 自定义帧)（SHA-256: `1a407c104f68b9158eccb8ab096614c7ca3448c1448c19a32ce0870766d5a516`）
