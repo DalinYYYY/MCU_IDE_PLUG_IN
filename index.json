@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "registryVersion": "2.1.4",
+  "registryVersion": "2.1.5",
   "name": "McuIDE 官方插件仓库 (DalinYYYY/MCU_IDE_PLUG_IN)",
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-30",
   "plugins": [
     {
       "id": "mcuide.daplink-studio",
@@ -49,8 +49,8 @@
     {
       "id": "mcuide.arch-atlas",
       "name": "ArchAtlas 嵌入式架构与并发透视图",
-      "version": "0.1.0",
-      "summary": "轻量离线嵌入式 C/C++ 架构图谱插件：自动绘制分层软件框架、文件与函数调用关系、RTOS/ISR 多线程运行逻辑与启动初始化流，融合 .uvprojx/.ioc/.htm/.su/.map 与实时调试态，支持源码双向跳转、上下游追踪、竞态/阻塞检测与交互式 HTML/SVG 导出。",
+      "version": "0.4.2",
+      "summary": "轻量离线嵌入式 C/C++ 架构图谱插件：支持全厂商 ARM Cortex-M/STAR-MC1、RISC-V、ESP32 与多 RTOS（FreeRTOS/Zephyr/RT-Thread/ThreadX/Pico SDK），自动绘制分层架构、调用星图、并发数据流与启动初始化流，融合 .uvprojx/.ewp/.mcuproj/CMakeLists.txt/compile_commands.json/.ioc/.htm/.su/.map 与实时调试态。",
       "author": "McuIDE Official",
       "homepage": "https://github.com/DalinYYYY/MCU_IDE_PLUG_IN",
       "license": "MIT",
@@ -79,9 +79,9 @@
       ],
       "artifacts": {
         "any": {
-          "url": "./plugins/mcuide.arch-atlas/mcuide.arch-atlas-0.1.0.mcuplugin",
-          "sha256": "79a40a6855c4f4a0a054f51fb25d5685d2f30916b96671ba435915c38a7da18a",
-          "sizeBytes": 78368
+          "url": "./plugins/mcuide.arch-atlas/mcuide.arch-atlas-0.4.2.mcuplugin",
+          "sha256": "b14c1915ac5badc36157cac10f2964de44b915e98e795bf287840157f97f00f1",
+          "sizeBytes": 100048
         }
       },
       "readme": "./plugins/mcuide.arch-atlas/README.md"
@@ -89,7 +89,7 @@
     {
       "id": "mcuide.can-protocol-panel",
       "name": "CAN / FDCAN / DBC 电机协议分析仪",
-      "version": "2.1.1",
+      "version": "2.1.2",
       "summary": "Plugin API v2.1 专业协议面板：内置标准 DBC 信号解析器、串口/RTT 帧流旁路抓包（io:streamTap）、MIT/FOC 电机报文构造与 CRC16 计算，支持一键将解码物理量推送至 McuIDE 示波器。",
       "author": "McuIDE Official",
       "homepage": "https://github.com/DalinYYYY/MCU_IDE_PLUG_IN",
@@ -117,19 +117,19 @@
       ],
       "artifacts": {
         "any": {
-          "url": "./plugins/mcuide.can-protocol-panel/mcuide.can-protocol-panel-2.1.1.mcuplugin",
-          "sha256": "1f1e94d81ac8d94b360a2143d836f0c5bdbf3da8ef8303375460ab33742b0145",
-          "sizeBytes": 6834
+          "url": "./plugins/mcuide.can-protocol-panel/mcuide.can-protocol-panel-2.1.2.mcuplugin",
+          "sha256": "ba364df7f03b8ef485baa4b897c7b7c8cc1b5312dcf89c661e6fba82d42a4af3",
+          "sizeBytes": 7286
         }
       },
       "readme": "./plugins/mcuide.can-protocol-panel/README.md"
     },
     {
       "id": "mcuide.rtos-inspector",
-      "name": "RTOS 内核感知视图 (FreeRTOS / RT-Thread)",
-      "version": "1.0.0",
-      "summary": "Plugin API v2.1 官方垂直插件：通过 debug:liveStream 自动识别工程中的 FreeRTOS / RT-Thread 内核符号，实时监控任务状态、优先级、栈高水位预警与堆剩余，并同步至 McuIDE 故障/RTOS 面板。",
-      "author": "McuIDE Official",
+      "name": "RTOS 内核感知视图 (FreeRTOS / RT-Thread / Zephyr)",
+      "version": "1.1.0",
+      "summary": "Plugin API v2.1 官方垂直插件：实时监控 FreeRTOS / RT-Thread / Zephyr 任务调度、优先级、栈高水位预警、堆内存趋势曲线、IPC 队列/信号量/互斥锁/定时器，并支持未调试态自动扫描工程 RTOS 源码直达定义。",
+      "author": "PinGo Official",
       "homepage": "https://github.com/DalinYYYY/MCU_IDE_PLUG_IN",
       "license": "MIT",
       "engine": ">=0.9.19",
@@ -141,6 +141,7 @@
         "rtos",
         "freertos",
         "rt-thread",
+        "zephyr",
         "debug",
         "stack",
         "v2.1"
@@ -154,9 +155,9 @@
       ],
       "artifacts": {
         "any": {
-          "url": "./plugins/mcuide.rtos-inspector/mcuide.rtos-inspector-1.0.0.mcuplugin",
-          "sha256": "4d346db864c3151b8c26837ea6a5405c6c284b4715c7cb44198616ffd7c7120e",
-          "sizeBytes": 5125
+          "url": "./plugins/mcuide.rtos-inspector/mcuide.rtos-inspector-1.1.0.mcuplugin",
+          "sha256": "98470b2f9ab03d98850efc52ef3a0294c5f75b8bf4013f6ce544b1de5f0eb9aa",
+          "sizeBytes": 11511
         }
       },
       "readme": "./plugins/mcuide.rtos-inspector/README.md"
@@ -164,7 +165,7 @@
     {
       "id": "mcuide.protocol-plotter",
       "name": "协议解包与波形桥接 (VOFA+ / JustFloat / 自定义帧)",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "summary": "Plugin API v2.1 官方垂直插件：零冲突旁路挂载 McuIDE 串口与 SEGGER RTT 字节流（io:streamTap），支持 VOFA+ JustFloat、FireWater CSV 及自定义二进制帧（帧头/类型/CRC16），实时解包直推内核示波器。",
       "author": "McuIDE Official",
       "homepage": "https://github.com/DalinYYYY/MCU_IDE_PLUG_IN",
@@ -191,9 +192,9 @@
       ],
       "artifacts": {
         "any": {
-          "url": "./plugins/mcuide.protocol-plotter/mcuide.protocol-plotter-1.0.0.mcuplugin",
-          "sha256": "1a407c104f68b9158eccb8ab096614c7ca3448c1448c19a32ce0870766d5a516",
-          "sizeBytes": 5079
+          "url": "./plugins/mcuide.protocol-plotter/mcuide.protocol-plotter-1.0.1.mcuplugin",
+          "sha256": "24e4852dfda45665670d9e079861b7868cde7d102f4fe5902f4e00e9d77a5dd8",
+          "sizeBytes": 5531
         }
       },
       "readme": "./plugins/mcuide.protocol-plotter/README.md"
@@ -201,7 +202,7 @@
     {
       "id": "mcuide.motor-foc-studio",
       "name": "电机 FOC / PID 实时调参工作台",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "summary": "Plugin API v2.1 官方垂直插件：通过 debug:liveStream 与 debug:write 自动发现目标芯片中的 PID/FOC 参数，提供带安全限幅保护的滑块在线调参、阶跃响应测试（同步推示波器）与 C 头文件参数导出。",
       "author": "McuIDE Official",
       "homepage": "https://github.com/DalinYYYY/MCU_IDE_PLUG_IN",
@@ -230,9 +231,9 @@
       ],
       "artifacts": {
         "any": {
-          "url": "./plugins/mcuide.motor-foc-studio/mcuide.motor-foc-studio-1.0.0.mcuplugin",
-          "sha256": "bc8cf1efb33583b2138e167d43f99c4e7e20b004f47621f54f7d360465a76bf6",
-          "sizeBytes": 5402
+          "url": "./plugins/mcuide.motor-foc-studio/mcuide.motor-foc-studio-1.0.1.mcuplugin",
+          "sha256": "55c182abec09c4df48c3df2470cc8fe2c55d01c3375e5c2e1f754b82ce087f76",
+          "sizeBytes": 5854
         }
       },
       "readme": "./plugins/mcuide.motor-foc-studio/README.md"
@@ -240,7 +241,7 @@
     {
       "id": "mcuide.static-analyzer",
       "name": "嵌入式 C / MISRA-C 静态合规检查器",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "summary": "Plugin API v2.1 官方垂直插件：零依赖扫描工作区 C/H 源码的嵌入式安全与 MISRA-C 风险（ISR 阻塞调用、动态堆分配、大局部数组爆栈、不安全字符串 API、switch 缺 default 等），一键回灌至「问题」面板与代码波浪线，支持编译后自动复查。",
       "author": "McuIDE Official",
       "homepage": "https://github.com/DalinYYYY/MCU_IDE_PLUG_IN",
@@ -266,9 +267,9 @@
       ],
       "artifacts": {
         "any": {
-          "url": "./plugins/mcuide.static-analyzer/mcuide.static-analyzer-1.0.1.mcuplugin",
-          "sha256": "cb5498e01522cbf0a81ae3982df2944f0a6d1ee3474ff48084177fd0997c0438",
-          "sizeBytes": 5314
+          "url": "./plugins/mcuide.static-analyzer/mcuide.static-analyzer-1.0.2.mcuplugin",
+          "sha256": "d23ee679dc8602f03f8a98bd5630af3ccd25738adb790eb735912684b129ea77",
+          "sizeBytes": 5781
         }
       },
       "readme": "./plugins/mcuide.static-analyzer/README.md"
@@ -276,7 +277,7 @@
     {
       "id": "mcuide.cubemx-sync",
       "name": "STM32CubeMX (.ioc) 引脚与时钟洞察",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "summary": "Plugin API v2.1 官方垂直插件：自动发现并解析工程工作区中的 STM32CubeMX (.ioc) 文件，可视化展示芯片型号一致性核对、SYSCLK/HCLK/APB 时钟树频率、已启用外设与引脚分配表。",
       "author": "McuIDE Official",
       "homepage": "https://github.com/DalinYYYY/MCU_IDE_PLUG_IN",
@@ -301,9 +302,9 @@
       ],
       "artifacts": {
         "any": {
-          "url": "./plugins/mcuide.cubemx-sync/mcuide.cubemx-sync-1.0.0.mcuplugin",
-          "sha256": "c9e56dea1156f2a8e1e32a310351f21173e4948edefaea175328a4bfd5826e69",
-          "sizeBytes": 4671
+          "url": "./plugins/mcuide.cubemx-sync/mcuide.cubemx-sync-1.0.1.mcuplugin",
+          "sha256": "7941e7d0c34746c360d16aa1ac58ebd8c151daaf4cc153adfe26ec4c3c70eb80",
+          "sizeBytes": 5113
         }
       },
       "readme": "./plugins/mcuide.cubemx-sync/README.md"

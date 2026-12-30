@@ -1,6 +1,6 @@
 # RTOS 内核观察器
 
-查看 FreeRTOS 或 RT-Thread 的任务状态、优先级和栈余量。
+查看 FreeRTOS、RT-Thread 或 Zephyr 的任务状态、优先级、栈余量、堆趋势和 IPC 对象。
 
 ![调试符号 → 任务列表 → 栈余量](./images/guide.svg)
 
